@@ -47,6 +47,7 @@
 
 | Project | What it covers |
 | --- | --- |
+| [Movie Assistant](https://github.com/d-pashkov/movie-assistant) | Movie recommendations for individuals and groups, with kNN, ALS and CatBoost ranking on MovieLens 32M |
 | [Linear classification from scratch](https://github.com/d-pashkov/linear-classification-from-scratch) | NumPy implementation, regularization, cross-validation and model evaluation |
 | [Optimization methods](https://github.com/d-pashkov/optimization-methods) | Gradient descent, Newton/BFGS, SGD/Nadam, autodiff and experiments |
 | [Go e-commerce microservices](https://github.com/d-pashkov/go-ecommerce-microservices) | gRPC, PostgreSQL, transactional outbox and Docker Compose |
